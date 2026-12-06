@@ -1,0 +1,6 @@
+services:
+  - type: web
+    runtime: static
+    name: security-attendance-v3
+    buildCommand: test -s public/index.html
+    staticPublishPath: ./public
